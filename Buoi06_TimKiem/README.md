@@ -1,6 +1,6 @@
 # Buổi 06 - TÌM KIẾM
 
-Họ tên: Nguyễn Hữu Khương · MSV: 10125179
+Họ tên: Phạm Vũ Minh Đức · MSV: 10125083
 
 ## Bài đã làm
 Bài 1, 2
